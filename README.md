@@ -38,7 +38,7 @@ It uses a binary tree to generate unique prefix codes for each character.
 ### 1. Get the Input String
 
 ```python
-input_string = "huffman coding"
+input_string = "NIKILA"
 ```
 
 ### 2. Calculate Character Frequency
@@ -106,7 +106,7 @@ for char, code in huffman_codes.items():
 
 ## Output
 
-<img width="392" height="360" alt="image" src="https://github.com/user-attachments/assets/59721177-11df-43ce-b5dd-58ce5ca87c4f" />
+<img width="396" height="193" alt="image" src="https://github.com/user-attachments/assets/bdc3adc3-0fb9-4146-bf0e-d21ca8694432" />
 
 
 ## Result
